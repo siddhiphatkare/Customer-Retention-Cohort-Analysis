@@ -1,0 +1,9 @@
+field,dtype,missing,distinct
+invoice_id,object,0,53628
+stock_code,object,0,5305
+description,object,4382,5698
+quantity,int64,0,1057
+ordered_at,datetime64[ns],0,47635
+price,float64,0,2807
+customer_id,float64,243007,5942
+country,object,0,43

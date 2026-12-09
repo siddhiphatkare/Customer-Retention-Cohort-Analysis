@@ -1,0 +1,12 @@
+{
+  "rows": 1067371,
+  "columns": 8,
+  "duplicate_rows": 34335,
+  "first": "2009-12-01 07:45:00",
+  "last": "2011-12-09 12:50:00",
+  "quantity_min": -80995,
+  "quantity_max": 80995,
+  "price_min": -53594.36,
+  "price_max": 38970.0,
+  "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+}

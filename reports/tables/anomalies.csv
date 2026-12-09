@@ -1,0 +1,10 @@
+flag,lines
+duplicate,34335
+cancellation,19494
+nonpositive_quantity,22950
+nonpositive_price,6207
+missing_customer,243007
+invalid_customer,0
+invalid_date,0
+invalid_invoice,19500
+missing_stock,0

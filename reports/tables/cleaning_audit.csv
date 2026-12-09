@@ -1,0 +1,8 @@
+reason,lines
+eligible,776621
+missing_customer,228488
+duplicate,34335
+cancellation,19104
+nonpositive_quantity,3393
+conflicting_header,2804
+nonpositive_price,2626

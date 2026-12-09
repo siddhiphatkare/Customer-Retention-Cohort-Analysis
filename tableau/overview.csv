@@ -1,0 +1,2 @@
+customers,orders,repeat_customers,repeat_rate,mean_frequency,median_days,eligible_90,repeat_by_30,repeat_by_90,revenue_gbp
+5875,36905,4252,0.7237446808510638,6.281702127659575,56.0,5277,1216,2493,17337724.748

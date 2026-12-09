@@ -1,0 +1,11 @@
+check,python_output,matched_rows
+06_overview,overview,1
+08_monthly_customers,monthly_customers,25
+09_repeat_purchase,overview,1
+10_purchase_frequency,purchase_frequency,90
+11_second_purchase,second_purchase,4252
+15_retention,cohort_revenue_retention,325
+17_inactivity,inactivity,2
+19_rfm_scores,customer_rfm,5875
+20_rfm_segments,rfm_segments,4
+22_follow_up_kpis,overview,1
