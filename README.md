@@ -85,21 +85,19 @@ The [cleaning audit](reports/tables/cleaning_audit.csv) shows how many lines wer
 
    **[Open the Tableau Public Dashboard](https://public.tableau.com/app/profile/siddhi.phatkare2455/viz/CustomerRetentionCohortAnalysis_17967952762550/CustomerRetentionDashboard)**
 
+ The published dashboard contains six worksheets organized into three sections.
+
    ### 1. Customer Overview
 
-   Shows the customer and order totals, repeat purchase rate, median time to second purchase, and monthly counts of new and returning customers.
+  Shows retention and spending by month since first purchase. Selecting a cohort filters the revenue chart, while the Maximum Cohort Age parameter controls the number of months displayed.
 
    ### 2. Cohort Retention
 
-   Shows retention and spending by month since first purchase. Select a cohort to filter the revenue chart, or use **Maximum Cohort Age** to change the number of months shown.
-
-   ![Monthly cohort retention heatmap](reports/figures/retention_heatmap.png)
+  Shows retention and spending by month since first purchase. Selecting a cohort filters the revenue chart, while the Maximum Cohort Age parameter controls the number of months displayed.
 
    ### 3. RFM Customer Segmentation
-
-   Compares customer counts and spending by segment. Selecting a segment in the spending chart filters the customer count chart.
-
-   ![Gross eligible spending by RFM segment](reports/figures/rfm_revenue_share.png)
+   
+   Compares customer counts and spending across RFM segments. Selecting a segment in the spending chart filters the corresponding customer count chart
 
    ## Project Structure
 
